@@ -73,9 +73,20 @@ class Appearance(BaseModel):
     method: str | None = Field(
         None,
         description=(
-            "Which measure produced the match: 'pdq' (strong under 31), "
+            "Which measure or engine produced the match: 'pdq' (strong under 31), "
             "'crop_segments' (crop-resistant segment hashing, strong under 16), "
-            "or 'phash' (candidate under 18)."
+            "'phash' (candidate under 18), or for reverse_search evidence the "
+            "engine the result came from, such as 'google_lens'."
+        ),
+    )
+    replayed: bool = Field(
+        False,
+        description=(
+            "True when this evidence was captured by a human earlier and is "
+            "being replayed, not produced live. Only reverse_search evidence is "
+            "replayed today, because we have no search API. The panel MUST show "
+            "this: evidence that looks live but is not would overstate what the "
+            "system can do."
         ),
     )
     orientation: str | None = Field(

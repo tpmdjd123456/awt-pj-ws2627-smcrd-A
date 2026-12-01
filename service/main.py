@@ -39,9 +39,9 @@ from service.models import (
     VerifyRequest,
     VerifyResponse,
 )
-from service.probes import c2pa_probe, phash_probe
+from service.probes import c2pa_probe, phash_probe, reverse_search_probe
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 # Probes that exist. Anything not here lands in probes_failed, so the panel can
 # tell the user which evidence was actually looked for.
@@ -72,12 +72,23 @@ def health() -> Health:
     return Health(ok=True, version=VERSION)
 
 
-def _tier(strength: str | None, c2pa_valid: bool) -> ConfidenceTier:
+def _tier(
+    strength: str | None, c2pa_valid: bool, reverse_hits: int = 0
+) -> ConfidenceTier:
+    """Confidence tier from whatever the probes found.
+
+    A reverse-search hit on its own is `candidate_match`, never `strong`.
+    `strong` is reserved for exact perceptual identity, which is the only thing
+    we have measured a false-positive rate for — 0 in 600 on real pairs. Reverse
+    search has no measured false-positive rate on this corpus, and the results
+    are replayed and human-judged, so claiming `strong` for it would be an
+    unearned promotion. If hashing also matched, hashing's strength stands.
+    """
     if c2pa_valid:
         return ConfidenceTier.verified_origin
     if strength == "strong":
         return ConfidenceTier.strong_match
-    if strength == "candidate":
+    if strength == "candidate" or reverse_hits:
         return ConfidenceTier.candidate_match
     return ConfidenceTier.no_evidence
 
@@ -127,10 +138,38 @@ def run_probes(data: bytes, mime: str = "image/jpeg") -> VerifyResponse:
         except Exception:
             failed.append("phash")
 
-    # Not built yet. Reported as failed rather than quietly omitted, so the
-    # confidence tier can be read honestly.
-    failed += ["reverse_search", "factcheck"]
+    # --- reverse search (replayed) -------------------------------------------
+    # Not a live search. Results a human captured by hand are replayed from
+    # data/reverse_search/results.csv — see the probe's docstring. If nothing
+    # was captured for this image the probe reports as failed, because "we did
+    # not search" and "we searched and found nothing" are different claims and
+    # the panel has to be able to tell them apart.
+    reverse_hits: list[dict] = []
+    try:
+        reverse_hits = reverse_search_probe.search(data)
+        ran.append("reverse_search")
+        for h in reverse_hits:
+            candidates.append(
+                Appearance(
+                    date=h["date"],
+                    source=h["source"],
+                    url=h["url"],
+                    caption=h["caption"],
+                    evidence_type=EvidenceType.reverse_search,
+                    method=h["engine"],
+                    replayed=True,
+                )
+            )
+    except Exception:
+        failed.append("reverse_search")
 
+    # Not built.
+    failed.append("factcheck")
+
+    # Earliest first across every probe, so a reverse-search hit that predates
+    # the hash match becomes the headline. Undated appearances go last rather
+    # than being dropped.
+    candidates.sort(key=lambda a: (a.date is None, a.date or ""))
     earliest = candidates[0] if candidates else None
 
     # attested_context stays None on every path here. A hash match says WHERE
@@ -147,7 +186,9 @@ def run_probes(data: bytes, mime: str = "image/jpeg") -> VerifyResponse:
         earliest_known_appearance=earliest,
         candidates=candidates[1:],
         attested_context=attested,
-        confidence_tier=_tier(best["match_strength"] if best else None, c2pa_valid),
+        confidence_tier=_tier(
+            best["match_strength"] if best else None, c2pa_valid, len(reverse_hits)
+        ),
         probes_run=ran,
         probes_failed=[p for p in PLANNED_PROBES if p in failed],
         elapsed_ms=int((time.perf_counter() - started) * 1000),

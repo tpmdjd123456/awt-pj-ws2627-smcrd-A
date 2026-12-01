@@ -164,6 +164,7 @@ Both optional and nullable, so existing panel code is unaffected.
 | --- | --- | --- |
 | `method` | `pdq` · `crop_segments` · `phash` · `null` | Which measure produced the match. `distance` belongs to *that* measure, and the scales differ — a crop-resistant match can sit at PDQ 118 while its segment distance is 6, so showing a distance without its method is unreadable. |
 | `orientation` | `mirrored` · `rotated_90` · `rotated_180` · `rotated_270` · `flipped_vertical` · `transposed` · `transverse` · `null` | How the queried media differs in orientation from this appearance. `null` means same orientation, or that PDQ was not the matching measure. |
+| `replayed` | `true` · `false` (default) | **The panel must show this.** `true` means the evidence was captured by a human earlier and is being replayed, not produced live. Only `reverse_search` evidence is replayed today, because we have no search API. Evidence that looks live but is not would overstate what the system does. |
 
 **Worth surfacing in the panel.** A mirrored copy is not pixel-identical, so a
 user comparing the two images sees a difference; saying "this is the earliest
@@ -201,7 +202,7 @@ so we found nothing. The panel must not render that as "nothing found".
 | --- | --- |
 | `c2pa` | live — reads Content Credentials, validates the signature |
 | `phash` | live — PDQ (all 8 orientations), pHash and crop-resistant matching against `data/hash_index.json` |
-| `reverse_search` | not built — always in `probes_failed` |
+| `reverse_search` | **replayed**, not live — returns searches a human captured in `data/reverse_search/results.csv`; in `probes_failed` for any image that was never searched |
 | `factcheck` | not built — always in `probes_failed` |
 
 `attested_context` is currently **always `null`**, on every path. A hash match

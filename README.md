@@ -85,9 +85,28 @@ cannot fetch at all, and some hosts refuse unauthenticated requests. The
 extension already holds the bytes, so handing them over skips all of that.
 **Use it for the demo.**
 
-The C2PA and perceptual-hash probes are live. Reverse search and fact-check
-lookup are not built, so they are listed in `probes_failed` rather than quietly
-left out — the panel can then say which evidence was actually looked for.
+The C2PA and perceptual-hash probes are live. Reverse search is **replayed, not
+live**: we have no search API, so a subset was searched by hand and the results
+are replayed through the pipeline, marked `replayed: true` on every appearance
+(`docs/findings-reverse-search.md`). Fact-check lookup is not built. Anything
+not available for a given image is listed in `probes_failed` rather than quietly
+left out, so the panel can say which evidence was actually looked for — and in
+particular can distinguish *we searched and found nothing* from *we never
+searched*.
+
+### Reverse search probe (replayed)
+
+```bash
+python tools/make_reverse_search_worksheet.py   # pick the subset, emit the worksheet
+# ... do the searches by hand, save as data/reverse_search/results.csv ...
+python -m service.probes.reverse_search_probe some-image.jpg
+python tools/evaluate_reverse_search.py         # recall on the cases hashing misses
+```
+
+The subset is **chosen, not sampled**: every case hashing misses, plus four it
+finds as controls. The misses are the only place a second probe can earn its
+cost. See [`data/reverse_search/README.md`](data/reverse_search/README.md) for
+how to fill the worksheet.
 
 Interactive schema: <http://localhost:8000/docs> · contract: [`docs/api.md`](docs/api.md)
 
