@@ -399,26 +399,26 @@ case_20,data/media/case_20/original.jpg,data/transformed/case_20/mirror_h.jpg,mi
 case_20,data/media/case_20/original.jpg,data/transformed/case_20/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,1042,695,1042,695
 case_20,data/media/case_20/original.jpg,data/transformed/case_20/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,1042,695,1042,695
 case_20,data/media/case_20/original.jpg,data/transformed/case_20/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 208}",95,1042,695,1042,695
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/none_original.jpg,none,original,{},95,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [35, 13, 1403, 512]}",95,1438,525,1368,499
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [71, 26, 1367, 499]}",95,1438,525,1296,473
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [143, 52, 1295, 473]}",95,1438,525,1152,421
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [215, 78, 1223, 447]}",95,1438,525,1008,369
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [287, 105, 1151, 420]}",95,1438,525,864,315
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 963, 525], ""aspect_ratio_changed"": true}",95,1438,525,963,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [475, 0, 1438, 525], ""aspect_ratio_changed"": true}",95,1438,525,963,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 1438, 352], ""aspect_ratio_changed"": true}",95,1438,525,1438,352
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 173, 1438, 525], ""aspect_ratio_changed"": true}",95,1438,525,1438,352
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/resize_50.jpg,resize,50,"{""percent"": 50}",95,1438,525,719,262
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/resize_25.jpg,resize,25,"{""percent"": 25}",95,1438,525,360,131
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,1438,525,1294,472
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,1438,525,1438,525
-case_21,data/media/case_21/original.jpeg,data/transformed/case_21/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 157}",95,1438,525,1438,525
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/none_original.jpg,none,original,{},95,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [51, 18, 1996, 728]}",95,2047,746,1945,710
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [102, 37, 1945, 709]}",95,2047,746,1843,672
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [204, 74, 1843, 672]}",95,2047,746,1639,598
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [307, 111, 1740, 635]}",95,2047,746,1433,524
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [409, 149, 1638, 597]}",95,2047,746,1229,448
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 1371, 746], ""aspect_ratio_changed"": true}",95,2047,746,1371,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [676, 0, 2047, 746], ""aspect_ratio_changed"": true}",95,2047,746,1371,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 2047, 500], ""aspect_ratio_changed"": true}",95,2047,746,2047,500
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 246, 2047, 746], ""aspect_ratio_changed"": true}",95,2047,746,2047,500
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/resize_50.jpg,resize,50,"{""percent"": 50}",95,2047,746,1024,373
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/resize_25.jpg,resize,25,"{""percent"": 25}",95,2047,746,512,186
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,2047,746,1842,671
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,2047,746,2047,746
+case_21,data/media/case_21/original.jpeg,data/transformed/case_21/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 223}",95,2047,746,2047,746
 case_22,data/media/case_22/original.jpeg,data/transformed/case_22/none_original.jpg,none,original,{},95,436,586,436,586
 case_22,data/media/case_22/original.jpeg,data/transformed/case_22/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [10, 14, 426, 572]}",95,436,586,416,558
 case_22,data/media/case_22/original.jpeg,data/transformed/case_22/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [21, 29, 415, 557]}",95,436,586,394,528
@@ -499,3 +499,103 @@ case_25,data/media/case_25/original.jpg,data/transformed/case_25/mirror_h.jpg,mi
 case_25,data/media/case_25/original.jpg,data/transformed/case_25/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,2048,1367,2048,1367
 case_25,data/media/case_25/original.jpg,data/transformed/case_25/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,2048,1367,2048,1367
 case_25,data/media/case_25/original.jpg,data/transformed/case_25/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 410}",95,2048,1367,2048,1367
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/none_original.jpg,none,original,{},95,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [25, 17, 999, 666]}",95,1024,683,974,649
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [51, 34, 973, 649]}",95,1024,683,922,615
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [102, 68, 922, 615]}",95,1024,683,820,547
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [153, 102, 871, 581]}",95,1024,683,718,479
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [204, 136, 820, 547]}",95,1024,683,616,411
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 686, 683], ""aspect_ratio_changed"": true}",95,1024,683,686,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [338, 0, 1024, 683], ""aspect_ratio_changed"": true}",95,1024,683,686,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 1024, 458], ""aspect_ratio_changed"": true}",95,1024,683,1024,458
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 225, 1024, 683], ""aspect_ratio_changed"": true}",95,1024,683,1024,458
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/resize_50.jpg,resize,50,"{""percent"": 50}",95,1024,683,512,342
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/resize_25.jpg,resize,25,"{""percent"": 25}",95,1024,683,256,171
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,1024,683,922,615
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,1024,683,1024,683
+case_26,data/media/case_26/original.jpg,data/transformed/case_26/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 204}",95,1024,683,1024,683
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/none_original.jpg,none,original,{},95,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [51, 33, 1997, 1326]}",95,2048,1359,1946,1293
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [102, 67, 1946, 1292]}",95,2048,1359,1844,1225
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [204, 135, 1844, 1224]}",95,2048,1359,1640,1089
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [307, 203, 1741, 1156]}",95,2048,1359,1434,953
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [409, 271, 1639, 1088]}",95,2048,1359,1230,817
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 1372, 1359], ""aspect_ratio_changed"": true}",95,2048,1359,1372,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [676, 0, 2048, 1359], ""aspect_ratio_changed"": true}",95,2048,1359,1372,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 2048, 911], ""aspect_ratio_changed"": true}",95,2048,1359,2048,911
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 448, 2048, 1359], ""aspect_ratio_changed"": true}",95,2048,1359,2048,911
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/resize_50.jpg,resize,50,"{""percent"": 50}",95,2048,1359,1024,680
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/resize_25.jpg,resize,25,"{""percent"": 25}",95,2048,1359,512,340
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,2048,1359,1843,1223
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,2048,1359,2048,1359
+case_27,data/media/case_27/original.jpg,data/transformed/case_27/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 407}",95,2048,1359,2048,1359
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/none_original.jpg,none,original,{},95,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [29, 16, 1143, 642]}",95,1172,658,1114,626
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [58, 32, 1114, 626]}",95,1172,658,1056,594
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [117, 65, 1055, 593]}",95,1172,658,938,528
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [175, 98, 997, 560]}",95,1172,658,822,462
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [234, 131, 938, 527]}",95,1172,658,704,396
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 785, 658], ""aspect_ratio_changed"": true}",95,1172,658,785,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [387, 0, 1172, 658], ""aspect_ratio_changed"": true}",95,1172,658,785,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 1172, 441], ""aspect_ratio_changed"": true}",95,1172,658,1172,441
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 217, 1172, 658], ""aspect_ratio_changed"": true}",95,1172,658,1172,441
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/resize_50.jpg,resize,50,"{""percent"": 50}",95,1172,658,586,329
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/resize_25.jpg,resize,25,"{""percent"": 25}",95,1172,658,293,164
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,1172,658,1055,592
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,1172,658,1172,658
+case_28,data/media/case_28/original.jpg,data/transformed/case_28/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 197}",95,1172,658,1172,658
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/none_original.jpg,none,original,{},95,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [13, 24, 515, 936]}",95,528,960,502,912
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [26, 48, 502, 912]}",95,528,960,476,864
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [52, 96, 476, 864]}",95,528,960,424,768
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [79, 144, 449, 816]}",95,528,960,370,672
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [105, 192, 423, 768]}",95,528,960,318,576
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 354, 960], ""aspect_ratio_changed"": true}",95,528,960,354,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [174, 0, 528, 960], ""aspect_ratio_changed"": true}",95,528,960,354,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 528, 643], ""aspect_ratio_changed"": true}",95,528,960,528,643
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 317, 528, 960], ""aspect_ratio_changed"": true}",95,528,960,528,643
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/resize_50.jpg,resize,50,"{""percent"": 50}",95,528,960,264,480
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/resize_25.jpg,resize,25,"{""percent"": 25}",95,528,960,132,240
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,528,960,475,864
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,528,960,528,960
+case_29,data/media/case_29/original.jpeg,data/transformed/case_29/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 158}",95,528,960,528,960
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/none_original.jpg,none,original,{},95,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_5.jpg,crop,5,"{""percent"": 5, ""mode"": ""total"", ""box"": [51, 34, 1997, 1331]}",95,2048,1365,1946,1297
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_10.jpg,crop,10,"{""percent"": 10, ""mode"": ""total"", ""box"": [102, 68, 1946, 1297]}",95,2048,1365,1844,1229
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_20.jpg,crop,20,"{""percent"": 20, ""mode"": ""total"", ""box"": [204, 136, 1844, 1229]}",95,2048,1365,1640,1093
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_30.jpg,crop,30,"{""percent"": 30, ""mode"": ""total"", ""box"": [307, 204, 1741, 1161]}",95,2048,1365,1434,957
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_40.jpg,crop,40,"{""percent"": 40, ""mode"": ""total"", ""box"": [409, 273, 1639, 1092]}",95,2048,1365,1230,819
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_offcentre_left67.jpg,crop_offcentre,left67,"{""side"": ""left"", ""kept_percent"": 67, ""box"": [0, 0, 1372, 1365], ""aspect_ratio_changed"": true}",95,2048,1365,1372,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_offcentre_right67.jpg,crop_offcentre,right67,"{""side"": ""right"", ""kept_percent"": 67, ""box"": [676, 0, 2048, 1365], ""aspect_ratio_changed"": true}",95,2048,1365,1372,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_offcentre_top67.jpg,crop_offcentre,top67,"{""side"": ""top"", ""kept_percent"": 67, ""box"": [0, 0, 2048, 915], ""aspect_ratio_changed"": true}",95,2048,1365,2048,915
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/crop_offcentre_bottom67.jpg,crop_offcentre,bottom67,"{""side"": ""bottom"", ""kept_percent"": 67, ""box"": [0, 450, 2048, 1365], ""aspect_ratio_changed"": true}",95,2048,1365,2048,915
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/resize_50.jpg,resize,50,"{""percent"": 50}",95,2048,1365,1024,682
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/resize_25.jpg,resize,25,"{""percent"": 25}",95,2048,1365,512,341
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/re_encode_q90.jpg,re_encode,q90,"{""jpeg_quality"": 90}",90,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/re_encode_q70.jpg,re_encode,q70,"{""jpeg_quality"": 70}",70,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/re_encode_q50.jpg,re_encode,q50,"{""jpeg_quality"": 50}",50,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/screenshot_s90q75.jpg,screenshot,s90q75,"{""scale"": 0.9, ""jpeg_quality"": 75}",75,2048,1365,1843,1228
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/mirror_h.jpg,mirror,h,"{""axis"": ""horizontal""}",95,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/text_overlay_bar.jpg,text_overlay,bar,"{""style"": ""caption_bar"", ""bar_height_pct"": 14, ""text"": ""BREAKING: Happening right now""}",95,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/text_overlay_meme.jpg,text_overlay,meme,"{""style"": ""meme_block"", ""text_top"": ""This is happening right now"", ""text_bottom"": ""They don't want you to see this""}",95,2048,1365,2048,1365
+case_30,data/media/case_30/original.jpg,data/transformed/case_30/logo_corner.jpg,logo,corner,"{""position"": ""bottom_right"", ""width_px"": 409}",95,2048,1365,2048,1365
