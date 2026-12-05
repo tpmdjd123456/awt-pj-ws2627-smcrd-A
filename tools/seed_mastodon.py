@@ -12,7 +12,7 @@ Usage (from the repo root):
     python tools/seed_mastodon.py data/dataset.csv --weeks 6                  # all cases over 6 weeks
 """
 
-import argparse, csv, os, random, sys
+import argparse, csv, os, random, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -22,7 +22,12 @@ TAG = "\n\n#SMCRDdemo"
 
 
 def post_text(row):
-    return row["reused_caption"].strip() + TAG
+    # Mastodon's 500-character limit counts the content warning too.
+    cap = row["reused_caption"].strip()
+    budget = MAX_CHARS - len(CW) - len(TAG)
+    if len(cap) > budget:
+        cap = cap[:budget - 1].rstrip() + "…"
+    return cap + TAG
 
 
 def check(rows, root):
@@ -45,6 +50,7 @@ def main():
     ap.add_argument("--only", help="comma-separated case_ids, e.g. case_01,case_02")
     ap.add_argument("--dry-run", action="store_true", help="check files and print the plan, post nothing")
     ap.add_argument("--no-cw", action="store_true", help="post without the content warning")
+    ap.add_argument("--start-days", type=float, default=0, help="start the schedule this many days from now")
     args = ap.parse_args()
 
     csv_path = Path(args.csv)
@@ -62,7 +68,7 @@ def main():
         print("\n".join("  " + p for p in problems))
         sys.exit(1)
 
-    start = datetime.now(timezone.utc) + timedelta(hours=1)
+    start = datetime.now(timezone.utc) + timedelta(hours=1, days=args.start_days)
     step = timedelta(weeks=args.weeks) / max(len(rows), 1)
     plan = []
     for i, r in enumerate(rows):
@@ -79,13 +85,22 @@ def main():
     base = os.environ["MASTODON_URL"].rstrip("/")
     head = {"Authorization": f"Bearer {os.environ['MASTODON_TOKEN']}"}
 
+    failed = []
     for r, when in plan:
         with open(root / r["local_path_reused"], "rb") as f:
             m = requests.post(f"{base}/api/v2/media", headers=head, files={"file": f})
         m.raise_for_status()
+        media_id = m.json()["id"]
+        # Large files are processed asynchronously (HTTP 202, url still null).
+        # Posting before processing finishes fails with 422, so wait for it.
+        for _ in range(30):
+            if m.json().get("url"):
+                break
+            time.sleep(2)
+            m = requests.get(f"{base}/api/v1/media/{media_id}", headers=head)
         data = {
             "status": post_text(r),
-            "media_ids[]": m.json()["id"],
+            "media_ids[]": media_id,
             "visibility": "unlisted",
             "scheduled_at": when.isoformat(),
             "language": "en",
@@ -93,9 +108,14 @@ def main():
         if not args.no_cw:
             data["spoiler_text"] = CW
         s = requests.post(f"{base}/api/v1/statuses", headers=head, data=data)
-        s.raise_for_status()
+        if not s.ok:
+            print(f"SKIPPED {r['case_id']} ({s.status_code}): {s.text}")
+            failed.append(r["case_id"])
+            continue
         print(f"scheduled {r['case_id']} for {when:%Y-%m-%d %H:%M} UTC (id {s.json().get('id')})")
 
+    if failed:
+        print(f"\nNot scheduled: {', '.join(failed)}. Rerun later with --only {','.join(failed)}")
 
 if __name__ == "__main__":
     main()
