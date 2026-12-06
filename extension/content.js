@@ -375,7 +375,8 @@ function extractTikTok(el) {
   };
 }
 
-// Specifically for Mastodon (our demo feed). Works on any instance: the web app is the same.
+// Specifically for Mastodon (our demo feed on mastodon.social). Other instances would also need
+// their URL in manifest.json "matches" and in SUPPORTED_SITES in background.js.
 function extractMastodon(el, mediaEl) {
   const start = mediaEl || el;
   const status = start.closest(".detailed-status, .status") || start.closest("article");

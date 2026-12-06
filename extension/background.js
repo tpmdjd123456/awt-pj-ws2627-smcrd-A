@@ -79,6 +79,12 @@ async function handleClick(info, tab) {
         : "Video stream (blob:) can't be downloaded and no thumbnail was found; see docs/video-blob.md.");
   }
 
+  // What the service actually checks. It hashes images, so for any video (blob: or a real
+  // .mp4 like on Mastodon) send the poster frame when there is one, and remember that we did.
+  const isVideo = capture.media_type === "video" || capture.media_url?.startsWith("blob:");
+  capture.checked_thumbnail = isVideo && !!capture.video_poster;
+  capture.checked_url = capture.checked_thumbnail ? capture.video_poster : capture.media_url;
+
   // Change in media URL expiry
   capture.media_url_expires = mediaUrlExpiry(capture.media_url);
   console.log("[SMCRD] capture:", capture);
@@ -95,10 +101,8 @@ async function handleClick(info, tab) {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
-        // blob: URLs can't be downloaded; for videos send the thumbnail instead
-        media_url: capture.media_url?.startsWith("blob:")
-          ? capture.video_poster || capture.media_url
-          : capture.media_url,
+        // videos: the poster frame (see checked_thumbnail above); images: the image itself
+        media_url: capture.checked_url,
         post_url: capture.post_url,
         post_caption: capture.post_caption,
         post_date: capture.post_date,
