@@ -58,8 +58,13 @@ INDEX_PATH = Path("data/hash_index.json")
 # tools/evaluate_hashing.py and tools/evaluate_transformations.py after adding
 # cases, and do not assume the old numbers still hold.
 PDQ_STRONG = 31          # Meta's own guidance; our unrelated floor is 94 at 25 cases
-PHASH_CANDIDATE = 18     # 20 false-positived; 18 is safe once weak leads are
-                         # suppressed in the presence of a strong match (below)
+# 20, then 18, each false-positived at exactly its own threshold. At 40 cases
+# the transformed-query noise floor is pHash 16, so 18 sat *inside* the noise:
+# it produced 5 false positives across 800 variants. 16 removes 4 of them and
+# costs one real case (case_29, at 18). 15 would remove the last one and cost
+# two more cases, which is a worse trade. The survivor is candidate-tier and
+# documented in docs/findings-hashing.md.
+PHASH_CANDIDATE = 16
 
 # Crop-resistant matching trades segment count against per-segment distance.
 # At 25 cases a flat "2 segments within 16" produced 8 false positives, every

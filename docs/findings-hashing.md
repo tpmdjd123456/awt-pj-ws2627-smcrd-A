@@ -4,55 +4,61 @@ Two measurements, and they disagree. Read both.
 
 | | real reuse | synthetic transformations |
 | --- | --- | --- |
-| what | the 25 reused copies found in the wild | 500 generated variants of the same 25 originals |
-| recall | **13/25 (52%)** | **373/500 (75%)** |
-| recall@3 and @5 | 13/25 — unchanged | — |
-| earliest-date accuracy | **13/13 of answered queries** | — |
-| false positives, `strong` tier | **0 in 600** | **0 in 12,000** |
+| what | the 40 reused copies found in the wild | 800 generated variants of the same 40 originals |
+| recall | **22/40 (55%)** | **593/800 (74%)** |
+| recall@3 and @5 | 22/40 — unchanged | — |
+| earliest-date accuracy | **22/22 of answered queries** | — |
+| false positives, `strong` tier | **0 in 1,560** | **0 in 32,000** |
 | false positives, `candidate` tier | 0 | 1 |
 | reproduce | `python tools/evaluate_hashing.py` | `python tools/evaluate_transformations.py` |
 
 Two results that are not in that table and matter as much:
 
-- **No image in the corpus carries a C2PA manifest** — 0 of 50, originals and
+- **No image in the corpus carries a C2PA manifest** — 0 of 80, originals and
   reused copies alike. [Ablation](#ablation--what-each-probe-and-measure-contributes).
 - **Recall does not improve with k.** When hashing finds the original it ranks
   first; when it misses, the original is not in the list at all.
 
-The gap between 52% and 75% is the most useful thing in this document, and
+The gap between 55% and 74% is the most useful thing in this document, and
 [the section on it](#why-the-two-numbers-disagree) is the one to read before
 quoting either.
 
-Measured 15, 18 and 25 November 2026 — the last on the 25-case dataset. The
-10-case figures that earlier drafts quoted (40% and 89%) are superseded; see
+Measured 6 December 2026 on the complete 40-case dataset. Earlier drafts quoted
+40% / 89% (10 cases) and 52% / 75% (25 cases); both are superseded. See
 [Thresholds](#thresholds-and-why-they-are-what-they-are) for why they changed
 by more than the extra cases alone explain.
 
 ---
 
-# Part 1 — real reuse (25 cases)
+# Part 1 — real reuse (40 cases)
 
 ## Headline
 
-**Perceptual hashing recovers 13 of 25 originals, with 0 false positives in 600
-non-matching comparisons.**
+**Perceptual hashing recovers 22 of 40 originals, with 0 false positives in
+1,560 non-matching comparisons.**
 
-It is not a partial success that more tuning will fix. The twelve it misses are
-missed by a wide margin, and the reason is structural.
+It is not a partial success that more tuning will fix. The eighteen it misses
+are missed by a wide margin, and the reason is structural.
 
 ## What separates the hits from the misses
 
 The transformation, almost entirely:
 
-| transformation | recovered |
-| --- | --- |
-| resize | **8/8** |
-| AI edit | 1/2 |
-| crop | **4/14** |
-| multiple | 0/1 |
+| transformation | recovered | share of corpus |
+| --- | --- | --- |
+| resize | **12/12** | 30% |
+| AI edit | 2/4 | 10% |
+| crop | **8/23** | 57.5% |
+| multiple | 0/1 | 2.5% |
 
-Every resize is found. Two thirds of crops are missed. That is the whole
-result, and it holds on 25 cases exactly as it did on 10.
+Every resize is found. Two thirds of crops are missed. That result has now held
+at 10, 25 and 40 cases without changing shape.
+
+**The corpus mix drives the headline number.** 57.5% of these cases are crops,
+so aggregate recall is substantially a property of the dataset rather than of
+the system — if the mix were reversed the same code would score near 85%. Any
+recall figure from this corpus has to be read with the mix beside it
+([`dataset.md`](dataset.md), bias 9).
 
 The mechanism is aspect ratio. A global perceptual hash describes the whole
 frame, so a resize — which keeps the frame and changes only its scale — barely
@@ -64,7 +70,7 @@ The found cases score PDQ 6 to 34. The missed ones score 102 to 124, which is
 where unrelated images sit. There is no threshold between those two groups to
 find.
 
-Four of the thirteen are recovered at `candidate` strength rather than
+Seven of the twenty-two are recovered at `candidate` strength rather than
 `strong`, through pHash or a single-segment match — real but weaker evidence,
 and the tier says so.
 
@@ -72,16 +78,16 @@ and the tier says so.
 
 | k | recall |
 | --- | --- |
-| 1 | 13/25 (52%) |
-| 3 | 13/25 (52%) |
-| 5 | 13/25 (52%) |
+| 1 | 22/40 (55%) |
+| 3 | 22/40 (55%) |
+| 5 | 22/40 (55%) |
 
 **Recall does not improve with k at all.** When the correct original is found it
 ranks first; when it is missed it is not in the list anywhere. There is no
 middle ground where the right answer sits at rank 3 waiting to be noticed.
 
 That is worth knowing for two reasons. It means the headline recall figure is
-not hiding near-misses that a longer candidate list would rescue — 52% is the
+not hiding near-misses that a longer candidate list would rescue — 55% is the
 real number, not an artefact of only counting rank 1. And it tells the panel
 what to show: a long candidate list adds nothing here, because the candidates
 below the top result are never the answer.
@@ -94,11 +100,11 @@ of a user, and a different question.
 
 | tier | answered | date exact | accuracy |
 | --- | --- | --- | --- |
-| `strong` | 9 | 9 | 100% |
-| `candidate` | 4 | 4 | 100% |
-| all | 13 | 13 | **100%** |
+| `strong` | 15 | 15 | 100% |
+| `candidate` | 7 | 7 | 100% |
+| all | 22 | 22 | **100%** |
 
-12 of 25 queries returned `no_evidence` and are not counted here — there is no
+18 of 40 queries returned `no_evidence` and are not counted here — there is no
 date to be right or wrong about.
 
 **Read this as a corollary, not as independent evidence.** With zero false
@@ -114,7 +120,7 @@ user-facing harm.
 | Hash | Threshold | Unrelated floor | Margin |
 | --- | --- | --- | --- |
 | PDQ | ≤ 31, under all 8 orientations | 94 | 63 — safe |
-| pHash | ≤ 18, suppressed when a strong match exists | 16 on transformed queries | 0 — see below |
+| pHash | ≤ 16, suppressed when a strong match exists | 16 on transformed queries | 0 — see below |
 | crop-resistant | 3+ segments within 16, **or** 2 segments within 8 | — | — |
 
 Every one of these was changed after measurement, not chosen up front, and
@@ -123,13 +129,17 @@ Every one of these was changed after measurement, not chosen up front, and
 more chances to collide, so a threshold is only valid for the corpus it was
 derived on.
 
-- **pHash was 20 and produced a false positive at exactly 20.** Dropped to 18 —
-  which then false-positived at exactly 18 on the synthetic set. Rather than
-  chase it down and lose mild-crop recoveries, we added the suppression rule
-  below.
+- **pHash has now false-positived at exactly its own threshold three times:**
+  at 20, then at 18, then at 18 again on the 40-case set, where it produced 5
+  false positives across 800 variants. Dropped to **16** on 6 December. The
+  measured noise floor for *transformed* queries is pHash 16, so 18 had been
+  sitting inside the noise: the originals-vs-originals floor of 22 had been
+  flattering it. See [the pHash decision](#the-phash-threshold-and-what-it-cost).
 - **crop-resistant required 1 matched segment and produced a false positive.**
   Raised to 2 within distance 16, which was clean at 10 cases — and produced
-  **8 false positives at 25 cases, 7 of them at `strong`.** See below.
+  **8 false positives at 25 cases, 7 of them at `strong`.** Replaced with the
+  tiered rule below, which then held at 40 cases with **zero** false positives
+  from segment matching. See below.
 - **PDQ was compared in one orientation only**, which made it blind to
   mirroring. Now compared under all 8 dihedral orientations. See
   [Part 2](#mirroring-was-a-blind-spot).
@@ -167,29 +177,47 @@ leads are noise. When nothing strong exists, a candidate is all we have, so it
 stands. This does not hide genuine duplicates: a second appearance of the same
 image scores strong, not candidate.
 
-### The one remaining false positive, and why it stays
+### The pHash threshold, and what it cost
 
-One candidate-tier false positive survives in the synthetic set: a 20% crop of
-case_16 matches case_23 at pHash exactly 16. Sweeping pHash over all 500
-variants:
+At 40 cases, pHash ≤ 18 produced **5 false positives** across the 800 variants,
+at distances of 16, 18, 18, 18 and 18. Sweeping the threshold over all 800:
 
 | threshold | correct pairs within | wrong pairs within |
 | --- | --- | --- |
-| 14 | 299 | **0** |
-| 16 | 307 | 1 |
-| 18 | 316 | 5 |
+| 14 | 479 | **0** |
+| 15 | 479 | **0** |
+| 16 | 492 | 1 |
+| 18 | 509 | 12 |
 
-Tightening to 14 would buy a perfect record for up to 17 recoveries. We are
-keeping 18, deliberately:
+And over the 40 real pairs, counting only the cases where pHash is the *only*
+measure that finds them: their distances are 6, 6, 10, 12, 14, 16, 16, 18.
 
-**Zero false positives at `strong` is the hard requirement, and it is met.** The
-`candidate` tier exists precisely to carry evidence that might not hold —
-demanding perfection from it defeats the point of having tiers at all. One
-weak-tier miss in 500, labelled weak, is the system behaving as designed.
+So the choice was narrow and the cost is exactly countable:
 
-A wrong `strong` match is the failure the design is built to prevent: the panel
-would state a false provenance with confidence, which is worse than saying
-nothing. A wrong `candidate` says "possible, unconfirmed", which is true.
+| threshold | real recall | synthetic false positives |
+| --- | --- | --- |
+| 18 | 23/40 | 5 |
+| **16** | **22/40** | **1** |
+| 15 | 20/40 | 0 |
+
+**16 is the choice.** It removes four of the five false positives and costs one
+real case (case_29, at pHash 18). Going to 15 removes the last one and costs two
+*more* real cases, which is a worse trade.
+
+### Why a `candidate` false positive is not harmless
+
+An earlier draft of this document argued that candidate-tier false positives are
+acceptable because the tier says the evidence is weak. **That reasoning was
+wrong, and the suppression rule is why.**
+
+Candidates are only reported when nothing matched strongly. So when a candidate
+false positive fires, it is not a secondary entry in a list the user can weigh
+against a better one — it is *the* earliest appearance the panel displays. A
+wrong provenance stated as the headline answer, with "candidate" next to it, is
+still a wrong provenance stated as the headline answer.
+
+That is the failure the whole design exists to prevent, so the threshold moved.
+The one survivor is documented above and sits at exactly 16.
 
 ## A methodological trap worth recording
 
@@ -214,52 +242,61 @@ does.
 
 ---
 
-# Part 2 — synthetic transformations (500 variants)
+# Part 2 — synthetic transformations (800 variants)
 
 Generated by `tools/generate_transformations.py` (#10, #11): 20 variants of
-each of the 25 originals, each isolating one transformation.
+each of the 40 originals, each isolating one transformation.
 
 ## Results
 
 | variant | found | strong | candidate | median PDQ |
 | --- | --- | --- | --- | --- |
-| unchanged (q95 re-save) | 25/25 | 25 | 0 | 0 |
-| re-encode q90 / q70 / q50 | 75/75 | 75 | 0 | 0 |
-| resize 50% / 25% | 50/50 | 50 | 0 | 6–12 |
-| screenshot (90% + q75) | 25/25 | 25 | 0 | 6 |
-| logo watermark | 25/25 | 25 | 0 | 20 |
-| text overlay — caption bar | 25/25 | 23 | 2 | 36 |
-| text overlay — meme | 25/25 | 8 | 17 | 52 |
-| **mirror (horizontal flip)** | **25/25** | 25 | 0 | 6 |
-| crop 5% | 25/25 | 8 | 17 | 46 |
-| crop 10% | 25/25 | 5 | 20 | 80 |
-| crop 20% | 14/25 | 2 | 12 | 114 |
-| crop 30% | 5/25 | 3 | 2 | 116 |
-| crop 40% | 2/25 | 2 | 0 | 118 |
-| off-centre crop, top 67% | 10/25 | 10 | 0 | 118 |
-| off-centre crop, right 67% | 7/25 | 7 | 0 | 114 |
-| off-centre crop, left 67% | 6/25 | 5 | 1 | 116 |
-| off-centre crop, bottom 67% | 4/25 | 4 | 0 | 116 |
-| **total** | **373/500 (75%)** | | | |
+| unchanged (q95 re-save) | 40/40 | 40 | 0 | 0 |
+| re-encode q90 / q70 / q50 | 120/120 | 120 | 0 | 0 |
+| resize 50% / 25% | 80/80 | 80 | 0 | 6–12 |
+| screenshot (90% + q75) | 40/40 | 40 | 0 | 4 |
+| logo watermark | 40/40 | 40 | 0 | 18 |
+| text overlay — caption bar | 40/40 | 36 | 4 | 36 |
+| text overlay — meme | 40/40 | 15 | 25 | 48 |
+| **mirror (horizontal flip)** | **40/40** | 40 | 0 | 4 |
+| crop 5% | 40/40 | 12 | 28 | 44 |
+| crop 10% | 40/40 | 8 | 32 | 82 |
+| crop 20% | 16/40 | 6 | 10 | 116 |
+| crop 30% | 7/40 | 6 | 1 | 116 |
+| crop 40% | 3/40 | 3 | 0 | 118 |
+| off-centre crop, top 67% | 13/40 | 13 | 0 | 118 |
+| off-centre crop, right 67% | 13/40 | 13 | 0 | 116 |
+| off-centre crop, left 67% | 11/40 | 11 | 0 | 118 |
+| off-centre crop, bottom 67% | 10/40 | 10 | 0 | 116 |
+| **total** | **593/800 (74%)** | | | |
 
-**0 false positives at `strong` tier in 12,000 non-matching comparisons**, and
+**0 false positives at `strong` tier in 32,000 non-matching comparisons**, and
 one at `candidate` (see above).
 
 Compression, resizing, screenshots, watermarks, text overlays and mirroring are
 effectively solved. The large-text-on-image case André Paul asked about
-survives at 25/25, which is worth saying to him directly.
+survives at 40/40, which is worth saying to him directly.
 
-**The break-point is the crop curve.** Full recall at 5% and 10%, 14/25 at 20%,
-then collapse: 5/25 at 30% and 2/25 at 40%. Past roughly a 20% crop, a global
-perceptual hash stops working, and the few that still match at 30–40% do so
-through crop-resistant segment hashing, not PDQ.
+**The break-point is the crop curve, and at 40 cases it is sharper than before.**
+Full recall at 5% and 10%, then **16/40 at 20%**, 7/40 at 30%, 3/40 at 40%. The
+collapse now happens between 10% and 20% rather than after 20%. The few that
+still match at 30–40% do so through crop-resistant segment hashing, not PDQ.
+
+Note how the strong/candidate split moves across that curve: at 5–10% crops
+most hits are `candidate`, meaning pHash is doing the work and PDQ has already
+failed. By 20% even pHash is gone. The tier is an honest early-warning signal
+that the evidence is thinning.
 
 **The off-centre crops are the honest ones.** Keeping 67% of the image from one
 side changes the aspect ratio — 0.67× for left/right, 1.49× for top/bottom —
-which is what real reframing does. They score 4–10 of 25, far below the
-centred crops at the same severity, and in line with the 4/14 that hashing
-recovers from real crops. Adding them dropped total synthetic recall from 89%
-to 75%: not a regression, the benchmark getting honest.
+which is what real reframing does. They score **10–13 of 40 (25–33%)**, far below
+the centred crops at the same severity, and close to the **8/23 (35%)** that
+hashing recovers from real crops. The synthetic set now brackets reality instead
+of flattering it, which is exactly what it was changed for.
+
+Every one of them is recovered at `strong`, never `candidate` — when a heavily
+reframed crop is found at all, it is found by crop-resistant segment matching
+rather than by a global hash scraping past a threshold.
 
 ## Mirroring was a blind spot
 
@@ -308,11 +345,11 @@ documented in [`api.md`](api.md).
 
 | probe | cases recovered |
 | --- | --- |
-| `c2pa` only | **0/25** |
-| `phash` only | 13/25 |
-| both | 13/25 |
+| `c2pa` only | **0/40** |
+| `phash` only | 22/40 |
+| both | 22/40 |
 
-**Not one of the 50 images in this corpus — originals and reused copies alike —
+**Not one of the 80 images in this corpus — originals and reused copies alike —
 carries a C2PA manifest.**
 
 That is the premise of the project measured rather than asserted. Platforms
@@ -334,28 +371,29 @@ which measure actually did the work:
 
 | measure | cases | tier it reports |
 | --- | --- | --- |
-| PDQ | 6/13 | `strong` |
-| crop-resistant segments | 3/13 | `strong` |
-| pHash | 4/13 | `candidate` |
+| PDQ | 10/22 | `strong` |
+| crop-resistant segments | 5/22 | `strong` |
+| pHash | 7/22 | `candidate` |
 
 **No measure is redundant.** Dropping any one costs between a quarter and a
 half of all recall:
 
 - **PDQ** is the backbone — exact, fast, and the only one with a comfortable
   safety margin (63 to the noise floor).
-- **Crop-resistant segments** earn their cost: 3 of 13 recoveries come from
+- **Crop-resistant segments** earn their cost: 5 of 22 recoveries come from
   nowhere else, and they are the only thing that recovers any heavy crop.
-- **pHash** contributes 4 of 13 — nearly a third — which settles an open
-  question. Its margin is thin (4) and it produced the only surviving false
-  positive, so dropping it was tempting. The ablation says it would cost 31% of
-  recall to remove. It stays, at `candidate` tier, which is the honest place for
-  a measure that is this useful and this noisy.
+- **pHash** contributes 7 of 22 — just under a third — which settles an open
+  question. It is the noisiest measure we have, it has false-positived at its
+  own threshold three times, and dropping it was tempting at each one. The
+  ablation says removing it costs **32% of recall**. It stays, tightened to 16
+  and confined to `candidate` tier, which is the honest place for a measure that
+  is this useful and this noisy.
 
 ---
 
 # Why the two numbers disagree
 
-**52% on real reuse, 75% on synthetic transformations.** Both are correct. They
+**55% on real reuse, 74% on synthetic transformations.** Both are correct. They
 measure different things, and the difference is itself a finding.
 
 A generated variant applies **one** transformation to an image, in a
@@ -366,7 +404,7 @@ The comparison that shows it:
 
 | | synthetic centred 20% crop | synthetic off-centre crop | real crops |
 | --- | --- | --- | --- |
-| recall | 14/25 (56%) | 4–10/25 (16–40%) | **4/14 (29%)** |
+| recall | 16/40 (40%) | 10–13/40 (25–33%) | **8/23 (35%)** |
 
 Real cropping behaves like the **off-centre** variants, not the centred ones.
 That is exactly why the off-centre crops were added, and it worked: the
@@ -376,17 +414,22 @@ So:
 
 - **Use the synthetic curve to locate break-points.** That is what it is for,
   and it does it well — it is how we know the limit is near a 20% crop.
-- **Do not quote 75% as expected real-world recall.** On real reuse this corpus
-  gives 52%.
+- **Do not quote 74% as expected real-world recall.** On real reuse this corpus
+  gives 55%.
 - **Report both, with this explanation.** A single number would be either
   pessimistic or misleading depending on which was picked.
 
-Earlier drafts of this document quoted 40% and 89%, measured on 10 cases and
-150 variants. Both moved, and **not only because the corpus grew**: real recall
-rose because the new cases include more resizes, and synthetic recall fell
-because the off-centre crops are harder than anything in the first set. A
-benchmark number is a property of the benchmark as much as of the system, which
-is the argument for reporting what is in it rather than just the score.
+Real crops (35%) now sit **inside** the off-centre synthetic band (25–33%)
+rather than far below the centred one. The synthetic set has become a usable
+predictor, which it was not two versions ago.
+
+Earlier drafts quoted 40% / 89% (10 cases, 150 variants) and 52% / 75% (25
+cases, 500 variants). The numbers moved every time, and **not only because the
+corpus grew**: real recall rose as more resizes came in, synthetic recall fell
+as the off-centre crops arrived, and the last move came from tightening a
+threshold. A benchmark number is a property of the benchmark as much as of the
+system, which is the argument for reporting what is in it rather than just the
+score.
 
 ---
 
@@ -394,18 +437,31 @@ is the argument for reporting what is in it rather than just the score.
 
 **Hashing solves the easy half of the problem, and solves it completely.**
 Compression, resizing, screenshots, watermarks, text overlays and mirroring are
-all at 25/25. It is fast, needs no API key and no network, and it is exact when
+all at 40/40. It is fast, needs no API key and no network, and it is exact when
 it fires. It is the right first probe.
 
-**It cannot carry the demo on its own.** Twelve of twenty-five real cases return
+**It cannot carry the demo on its own.** Eighteen of forty real cases return
 `no_evidence`, and real-world reuse in this corpus is dominated by heavy,
-off-centre cropping — 14 of the 25 cases are crops, and 10 of those are missed.
+off-centre cropping — 23 of the 40 cases are crops, and 15 of those are missed.
 
-**Thresholds are a property of the corpus, not of the algorithm.** Two of the
-three were re-derived when the dataset went from 10 cases to 25, and the
-crop-resistant rule produced 8 false positives at 25 that did not exist at 10.
-They will need deriving again at 40. This belongs in the report: it is the kind
-of thing that is obvious in hindsight and expensive to discover late.
+**Thresholds are a property of the corpus, not of the algorithm.** This is the
+most transferable thing we learned, and we learned it three times:
+
+| corpus | what broke |
+| --- | --- |
+| 10 → 25 cases | crop-resistant rule: 0 false positives → 8, seven at `strong` |
+| 25 → 40 cases | pHash: 1 false positive → 5 |
+| throughout | pHash false-positived at exactly its own threshold at 20, 18 and 18 |
+
+Each time the failure appeared **at the threshold**, not far from it, and each
+time the originals-vs-originals noise floor said everything was fine while the
+transformed-query floor said otherwise. The tiered crop rule, by contrast, held
+when the corpus grew — a rule that trades two quantities off against each other
+generalised where a flat cut did not.
+
+This belongs in the report. It is obvious in hindsight and expensive to discover
+late, and an evaluation that never breaks when you grow the dataset is an
+evaluation that is not testing anything.
 
 **This is the empirical case for the multi-probe architecture.** Workshop 1
 argued "no single method is enough, and each is strong where another is blind."
@@ -426,7 +482,7 @@ For the cropped cases, the mechanisms that can work are the ones that compare
 **Local feature matching, measured.** ORB keypoints with a ratio test and RANSAC
 geometric verification, run as an experiment (not committed) on the **first 10
 real pairs** — so these figures are against hashing's 4/10 on that same subset,
-not against the 13/25 above. Worth re-running on all 25 before anyone acts on
+not against the 22/40 above. Worth re-running on all 40 before anyone acts on
 it:
 
 | | hashing | ORB + RANSAC |

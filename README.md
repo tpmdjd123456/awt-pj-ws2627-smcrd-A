@@ -157,36 +157,39 @@ durable copy.
 
 ### Measured results
 
-| | real reuse (25 cases) | synthetic variants (500) |
+| | real reuse (40 cases) | synthetic variants (800) |
 | --- | --- | --- |
-| recall | **13/25 (52%)** | **373/500 (75%)** |
-| false positives, `strong` | 0 in 600 | 0 in 12,000 |
+| recall | **22/40 (55%)** | **593/800 (74%)** |
+| false positives, `strong` | 0 in 1,560 | 0 in 32,000 |
 | false positives, `candidate` | 0 | 1 |
 
 Both are correct, and the gap is the finding. Compression, resizing,
-screenshots, watermarks, text overlays and mirroring are all recovered 25/25.
-Cropping is the break-point: full recall at 5% and 10%, 14/25 at 20%, then
-collapse — 5/25 at 30%.
+screenshots, watermarks, text overlays and mirroring are all recovered 40/40.
+Cropping is the break-point: full recall at 5% and 10%, then 16/40 at 20% and
+7/40 at 30%.
 
-**No image in the corpus carries a C2PA manifest** — 0 of 50, originals and
+**No image in the corpus carries a C2PA manifest** — 0 of 80, originals and
 reused copies alike. Platforms strip Content Credentials on upload, so the
 provenance metadata is missing exactly where it would help most. That is the
 project's premise, measured. Inside the hash probe no measure is redundant
-either: PDQ finds 6 of the 13, crop-resistant segments 3, pHash 4.
+either: PDQ finds 10 of the 22, crop-resistant segments 5, pHash 7.
 
-Recall does not improve with k — recall@1, @3 and @5 are all 13/25. When
+Recall does not improve with k — recall@1, @3 and @5 are all 22/40. When
 hashing finds the original it ranks first; when it misses, the original is not
 in the list at all.
 
-By transformation on real reuse: **resizes 8/8, crops 4/14**, AI edits 1/2.
+By transformation on real reuse: **resizes 12/12, crops 8/23**, AI edits 2/4.
+57.5% of the corpus is crops, so the headline number is substantially a
+property of the dataset mix, not of the system alone.
 Real crops are heavy and off-centre, which is what a global hash cannot
-survive. The off-centre synthetic crops reproduce that (4–10 of 25), so the
-synthetic set now brackets reality rather than flattering it — but it still
-**overstates real-world recall**. Quote both numbers, not one.
+survive. The off-centre synthetic crops reproduce that (10–13 of 40), close
+enough to the real 8/23 that the synthetic set now brackets reality rather than
+flattering it — but it still **overstates real-world recall**. Quote both
+numbers, not one.
 
-Thresholds are a property of the corpus, not the algorithm: two of the three
-had to be re-derived when the dataset grew from 10 cases to 25, and the
-crop-resistant rule produced 8 false positives at 25 that did not exist at 10.
+Thresholds are a property of the corpus, not the algorithm. Growing 10 → 25
+cases took the crop-resistant rule from 0 false positives to 8; growing 25 → 40
+took pHash from 1 to 5, and it was tightened to ≤ 16 on 6 December.
 **Re-run both evaluations after adding cases.**
 
 Thresholds, the measurements behind them, the mirroring blind spot and what to

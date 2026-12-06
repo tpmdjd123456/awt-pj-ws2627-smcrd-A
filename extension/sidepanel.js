@@ -75,8 +75,16 @@ function render({ capture, result, status, error }) {
     // crop_segments 6 and pdq 6 are not the same claim, and the same match can
     // read 6 on one scale and 118 on the other. See docs/api.md.
     ["Match", e && e.method
-      ? `${METHOD_NAMES[e.method] || e.method}: distance ${e.distance} (0 = identical image; lower = closer)`
+      ? (e.replayed
+          ? `${METHOD_NAMES[e.method] || e.method} (replayed)`
+          : `${METHOD_NAMES[e.method] || e.method}: distance ${e.distance} (0 = identical image; lower = closer)`)
       : null],
+    // We have no reverse image search API. A subset was searched by hand and the
+    // results are replayed. Evidence that looks live but is not would overstate
+    // what this tool does, so it is labelled wherever it appears.
+    ["How this was obtained", e?.replayed
+      ? "Recorded earlier by a person, replayed — not a live search"
+      : e ? "Checked live when you clicked" : null],
     // Hashing recovers mirrored and rotated copies, and when it does the image
     // shown here visibly differs from the one the user right-clicked. Saying so
     // explains the difference instead of looking like a mistake.
@@ -104,7 +112,11 @@ function verdict(result) {
   return looked.length === 0 ? "could_not_look" : "nothing_found";
 }
 
-const METHOD_NAMES = { phash: "pHash", pdq: "PDQ", crop_segments: "crop segments" };
+const METHOD_NAMES = {
+  phash: "pHash", pdq: "PDQ", crop_segments: "crop segments",
+  google_lens: "Google Lens", bing_visual: "Bing Visual Search",
+  yandex: "Yandex", tineye: "TinEye",
+};
 
 chrome.storage.session.get(null).then(render);
 chrome.storage.onChanged.addListener((_changes, area) => {

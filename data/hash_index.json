@@ -4,7 +4,7 @@
  "entries": [
   {
    "case_id": "case_01",
-   "event": "French student protests, autumn 2026",
+   "event": "2026 September\u2013October, French student protests",
    "path": "data/media/case_01/original.jpg",
    "earliest_date": "2015-06-23",
    "earliest_source": "REUTERS / Vahram Baghdasaryan / Photolure",
@@ -24,7 +24,7 @@
   },
   {
    "case_id": "case_02",
-   "event": "French student protests, autumn 2026",
+   "event": "2026 September\u2013October, French student protests",
    "path": "data/media/case_02/original.jpg",
    "earliest_date": "2016-06-18",
    "earliest_source": "PA Images / Dominic Lipinski (via Alamy)",
@@ -48,12 +48,12 @@
   },
   {
    "case_id": "case_03",
-   "event": "French student protests, autumn 2026",
+   "event": "2026 September\u2013October, French student protests",
    "path": "data/media/case_03/original.jpg",
    "earliest_date": "2026-09-29",
    "earliest_source": "Guillaume Bonnaud via Picture Alliance",
    "earliest_url": "https://search.picture-alliance.com/search/images(popup:image/493342510)",
-   "earliest_caption": "During the blockade in Bordeaux: an object explodes within a student \"barricade,\" and a firefighter catches fire.",
+   "earliest_caption": "Blockade of the Montaigne high school on Rue Sainte Catherine in preparation for the inter-union demonstration PH Guillaume Bonnaud / During the blockade in Bordeaux: an object explodes in a student barricade, a firefighter catches fire.",
    "pdq": "e19af5f172fe823fda8df1cfe542ea804091f06abdf31e9d0223f50cc0a415e2",
    "pdq_quality": 100,
    "phash": "94a39218eadc6f2b",
@@ -68,7 +68,7 @@
   },
   {
    "case_id": "case_04",
-   "event": "US\u2013Iran strikes, July 2026",
+   "event": "2026 March\u2013July, US-Israel war on Iran",
    "path": "data/media/case_04/original.jpg",
    "earliest_date": "2025-06-15",
    "earliest_source": "Stringer / Getty Images Europe",
@@ -85,7 +85,7 @@
   },
   {
    "case_id": "case_05",
-   "event": "Julius Malema sentencing hearing, East London, January 2026",
+   "event": "2026 January, Julius Malema sentencing hearing, East London",
    "path": "data/media/case_05/original.jpg",
    "earliest_date": "2025-10-06",
    "earliest_source": "qatarday",
@@ -102,7 +102,7 @@
   },
   {
    "case_id": "case_06",
-   "event": "INDIA bloc \u201cChalo Dilli\u201d rally, Delhi, 1 November 2026",
+   "event": "2026 November, India bloc \"Chalo Dilli\" rally, Delhi",
    "path": "data/media/case_06/original.jpeg",
    "earliest_date": "2019-02-04",
    "earliest_source": "Peoples Dispatch",
@@ -124,11 +124,11 @@
   },
   {
    "case_id": "case_07",
-   "event": "Iran\u2013Israel tensions after the Damascus consulate strike, April 2024",
+   "event": "2024 April, Iran\u2013Israel tensions after the Damascus consulate strike",
    "path": "data/media/case_07/original.jpg",
    "earliest_date": "2019-04-18",
    "earliest_source": "EPA / Abedin Taherkenareh",
-   "earliest_url": "https://epaimages.com/search.pp?pictureid=7687223",
+   "earliest_url": "https://web.archive.org/web/20240409162745/https://epaimages.com/search.pp?pictureid=7687223",
    "earliest_caption": "National Army Day celebrations in Tehran: Iranian army trucks carrying missiles take part in celebrations marking Army Day in the capital Tehran, called on countries across the Middle East to unite against the United States -- amid rising tensions between the two countries following the US classification of the Iranian Revolutionary Guards as a terrorist organization.",
    "pdq": "e0f9aa4659c5cb39233f25d2d0ca9e2e3dbc404562a0a3f1c057edd25bac92cf",
    "pdq_quality": 100,
@@ -143,10 +143,10 @@
   },
   {
    "case_id": "case_08",
-   "event": "Iranian missile strikes on US forces in Iraq, January 2020",
+   "event": "2020 January, Iranian missile strikes on US forces in Iraq",
    "path": "data/media/case_08/original.jpg",
    "earliest_date": "2019-11-15",
-   "earliest_source": "AFP",
+   "earliest_source": "BBC (AFP photo)",
    "earliest_url": "https://www.bbc.com/news/world-middle-east-50430783",
    "earliest_caption": "Gaza was hit by more air strikes after rockets were fired at Israel",
    "pdq": "731ce6c54e73712c9a8519bb652e8e676673e52e9993399ac64ca6633333418c",
@@ -160,7 +160,7 @@
   },
   {
    "case_id": "case_09",
-   "event": "Israel\u2013Gaza war, October 2023",
+   "event": "2023 October, Israel\u2013Gaza war",
    "path": "data/media/case_09/original.jpg",
    "earliest_date": "2019-03-25",
    "earliest_source": "Mahmud Hams / AFP",
@@ -179,12 +179,12 @@
   },
   {
    "case_id": "case_10",
-   "event": "Russian invasion of Ukraine, February 2022",
+   "event": "2022 February, Russian invasion of Ukraine",
    "path": "data/media/case_10/original.jpg",
    "earliest_date": "2022-02-24",
-   "earliest_source": " Wolfgang Schwan / Anadolu Agency via Getty Images",
+   "earliest_source": "Wolfgang Schwan / Anadolu Agency via Getty Images",
    "earliest_url": "https://www.gettyimages.de/detail/nachrichtenfoto/wounded-woman-named-locally-as-olena-kurilo-is-seen-nachrichtenfoto/1238718222",
-   "earliest_caption": "\nAirstrikes hit Kharkiv, Ukraine KHARKIV, UKRAINE - FEBRUARY 24: (EDITORS NOTE: Image depicts graphic content) A wounded woman, named locally as Olena Kurilo, is seen after an airstrike damages an apartment complex outside of Kharkiv, Ukraine on February 24, 2022.",
+   "earliest_caption": "Airstrikes hit Kharkiv, Ukraine KHARKIV, UKRAINE - FEBRUARY 24: (EDITORS NOTE: Image depicts graphic content) A wounded woman, named locally as Olena Kurilo, is seen after an airstrike damages an apartment complex outside of Kharkiv, Ukraine on February 24, 2022.",
    "pdq": "06e246d8c19342b760f70dff0cf97e6cfc61fc054c52b873a4e3b68ed2584b81",
    "pdq_quality": 100,
    "phash": "d9c08fb8e36725d0",
@@ -199,7 +199,7 @@
   },
   {
    "case_id": "case_11",
-   "event": "Israeli strikes on Beirut, Oct 2024",
+   "event": "2024 October, Israeli strikes on Beirut",
    "path": "data/media/case_11/original.jpg",
    "earliest_date": "2023-10-09",
    "earliest_source": "AFP via Getty Images",
@@ -216,7 +216,7 @@
   },
   {
    "case_id": "case_12",
-   "event": "Shooting at a US campaign rally, 13 Jul 2024",
+   "event": "2024 July, Shooting at a US campaign rally",
    "path": "data/media/case_12/original.jpg",
    "earliest_date": "2022-09-18",
    "earliest_source": "Reuters (Gaelen Morse)",
@@ -230,13 +230,13 @@
     "f8fc96c2f8f8f8fc",
     "f0b85caeb6f67b3d",
     "d8f4f8ece6e6ee6e",
-    "fefefefffeffffff",
+    "fefefffffeffffff",
     "8ca4dcd554756163"
    ]
   },
   {
    "case_id": "case_13",
-   "event": "Claimed new COVID wave in China, Dec 2024",
+   "event": "2024 December, Claimed new COVID wave in China",
    "path": "data/media/case_13/original.jpg",
    "earliest_date": "2023-01-05",
    "earliest_source": "AP (Andy Wong)",
@@ -260,7 +260,7 @@
   },
   {
    "case_id": "case_14",
-   "event": "Claimed bombing in New York, Jan 2023",
+   "event": "2023 January, Claimed bombing in New York",
    "path": "data/media/case_14/original.jpg",
    "earliest_date": "2017-12-11",
    "earliest_source": "AP (Andres Kudacki) via NBC News",
@@ -280,7 +280,7 @@
   },
   {
    "case_id": "case_15",
-   "event": "Claimed anti-war protest in Ukraine, Sept 2023",
+   "event": "2023 September, Claimed anti-war protest in Ukraine",
    "path": "data/media/case_15/original.jpg",
    "earliest_date": "2018-11-10",
    "earliest_source": "Stefano Guidi / ZUMA Wire",
@@ -299,10 +299,10 @@
   },
   {
    "case_id": "case_16",
-   "event": "Dismissal of Ukraine's defence minister, Sept 2023",
+   "event": "2023 September, Dismissal of Ukraine's defence minister",
    "path": "data/media/case_16/original.jpg",
    "earliest_date": "2020-02-14",
-   "earliest_source": "Oleksii Reznikov (Facebook page)",
+   "earliest_source": "Oleksii Reznikov via Facebook",
    "earliest_url": "https://www.facebook.com/1224903319/posts/10222013700671315/",
    "earliest_caption": "Valentine's Day. Heart cards dominate all the feeds today. Once, when I left public service, I made a post saying my plans were to finish my studies and finish falling in love. Plans always come true if you consciously send a request out into the Universe. She said \"Yes\"! Yulia Zoriy, time to confess to the world!!! ))))",
    "pdq": "a7d162c78a779bd1cf91323366f8999050164c7a3dacf60790ce6c0e1ca7cd6c",
@@ -325,7 +325,7 @@
   },
   {
    "case_id": "case_17",
-   "event": "Anti-migrant protests in South Africa, May 2026",
+   "event": "2026 May, Anti-migrant protests in South Africa",
    "path": "data/media/case_17/original.jpg",
    "earliest_date": "2022-02-13",
    "earliest_source": "AFP via Getty Images (Guillem Sartorio)",
@@ -348,7 +348,7 @@
   },
   {
    "case_id": "case_18",
-   "event": "Glastonbury Festival 2022, claimed litter after a climate speech",
+   "event": "2022 June, Glastonbury Festival, claimed litter after a climate speech",
    "path": "data/media/case_18/original.jpg",
    "earliest_date": "2015-06-29",
    "earliest_source": "David Hedges SWNS via Daily Mail",
@@ -366,7 +366,7 @@
   },
   {
    "case_id": "case_19",
-   "event": "Kenya anti-tax protests, June 2024",
+   "event": "2024 June, Kenya anti-tax protests",
    "path": "data/media/case_19/original.jpg",
    "earliest_date": "2017-11-19",
    "earliest_source": "Barlamane via AFP",
@@ -381,7 +381,7 @@
     "749c4366b6a14d2d",
     "1ef4e404248c0951",
     "d6c5a7acbd1f961a",
-    "e4f0d1ccb2f1cf6f",
+    "c4f0c1ccb2f1cf6f",
     "ccdadeeefe5a888e",
     "e66626f4666b5b63",
     "d44ceeca6366c6e6",
@@ -390,7 +390,7 @@
   },
   {
    "case_id": "case_20",
-   "event": "Russian invasion of Ukraine, Feb 2022",
+   "event": "2022 February, Russian invasion of Ukraine",
    "path": "data/media/case_20/original.jpg",
    "earliest_date": "2021-12-06",
    "earliest_source": "Anadolu Agency via Getty Images",
@@ -407,26 +407,26 @@
   },
   {
    "case_id": "case_21",
-   "event": "Trump rally in Waukesha, Wisconsin, Aug 2022",
+   "event": "2022 August, Trump rally in Waukesha, Wisconsin",
    "path": "data/media/case_21/original.jpeg",
-   "earliest_date": "2020-11-16",
-   "earliest_source": "EricTrump via X",
-   "earliest_url": "https://x.com/EricTrump/status/1328334898655096832",
-   "earliest_caption": "Biden couldn\u2019t get 10 people to a rally & went days without leaving his house. @realDonaldTrump received 11 million more votes than 2016,  nearly doubled African American support - this was every stop, multiple times a day. This election was rigged from the beginning.",
-   "pdq": "d92bca572654f48e19a94be1c77234d6fc3d49a9da03a4d5857810a84ab77e56",
+   "earliest_date": "2020-11-03",
+   "earliest_source": "DanScavino via X",
+   "earliest_url": "https://x.com/danscavino/status/1323472216000995329",
+   "earliest_caption": "WHAT A NIGHT IN WISCONSIN! Get out and VOTE #MAGA tomorrow! Vote.DonaldJTrump.com",
+   "pdq": "d92bc8572654f48e19a94be1c77234d6dc3d4ba9fa03a4d5857810a84ab77e56",
    "pdq_quality": 100,
    "phash": "a935768a8f5561ca",
-   "dhash": "030a829673031408",
+   "dhash": "030a8296730b1408",
    "crop_resistant": [
-    "c9c9c8cac9c3db79",
-    "3232726e0da5302c",
-    "808482828882a6f6",
-    "030a829673031408"
+    "c8c8c8cbc9c3db79",
+    "3232726e0da13805",
+    "80848882888aa6f7",
+    "030a8296730b1408"
    ]
   },
   {
    "case_id": "case_22",
-   "event": "Euro 2024 in Germany",
+   "event": "2024 June\u2013July, Euro 2024 in Germany",
    "path": "data/media/case_22/original.jpeg",
    "earliest_date": "2022-10-30",
    "earliest_source": "StopAntisemites via X",
@@ -450,7 +450,7 @@
   },
   {
    "case_id": "case_23",
-   "event": "Russian invasion of Ukraine, Feb 2022",
+   "event": "2022 February, Russian invasion of Ukraine",
    "path": "data/media/case_23/original.jpg",
    "earliest_date": "2016-03-22",
    "earliest_source": "Dmitry Muravsky",
@@ -468,7 +468,7 @@
   },
   {
    "case_id": "case_24",
-   "event": "Australian \"freedom convoy\" rallies, Feb 2022",
+   "event": "2022 February, Australian \"freedom convoy\" rallies",
    "path": "data/media/case_24/original.jpg",
    "earliest_date": "2019-06-27",
    "earliest_source": "Alamy",
@@ -488,7 +488,7 @@
   },
   {
    "case_id": "case_25",
-   "event": "Australian \"freedom convoy\" rallies, Feb 2022",
+   "event": "2022 February, Australian \"freedom convoy\" rallies",
    "path": "data/media/case_25/original.jpg",
    "earliest_date": "2009-05-28",
    "earliest_source": "Barry Z Levine via Getty Images",
@@ -505,6 +505,325 @@
     "a4ccf8a088808008",
     "e6fe9cdb6ffde1cd",
     "7448b9330fde7efb"
+   ]
+  },
+  {
+   "case_id": "case_26",
+   "event": "2024 July, Shooting at a US campaign rally",
+   "path": "data/media/case_26/original.jpg",
+   "earliest_date": "2022-09-12",
+   "earliest_source": "Alex Brandon via AP Photo",
+   "earliest_url": "https://newsroom.ap.org/editorial-photos-videos/detail?itemid=43c6c6c12c444421835cf1bf48bbd0e3&mediatype=photo",
+   "earliest_caption": "Former President Donald Trump rides around his golf course at Trump National Golf Club in Sterling, Va., Monday, Sept. 12, 2022.",
+   "pdq": "309afb18a26c36cc59b3c932264730cdc38ecdbd2acd71c2c666ee3959b607c3",
+   "pdq_quality": 100,
+   "phash": "c960b6ce3321d8de",
+   "dhash": "858693dbcbf2e5ed",
+   "crop_resistant": [
+    "858693dbcbf2e5ed",
+    "38f8c2b6c4922c6c",
+    "30b998b8b2f29e3a",
+    "e2e62ecbe3e9c9d8",
+    "934347cf39733e3b",
+    "898e653537b3a6d6"
+   ]
+  },
+  {
+   "case_id": "case_27",
+   "event": "2022 February, Russian invasion of Ukraine",
+   "path": "data/media/case_27/original.jpg",
+   "earliest_date": "2021-05-10",
+   "earliest_source": "Mahmud Hams / AFP via Getty Images",
+   "earliest_url": "https://www.gettyimages.de/detail/nachrichtenfoto/picture-shows-israeli-air-strikes-in-the-gaza-strip-nachrichtenfoto/1232810997?adppopup=true",
+   "earliest_caption": "A picture shows Israeli air strikes in the Gaza Strip, controlled by the Palestinian Islamist movement Hamas, on May 10, 2021. - Israel launched deadly air strikes on Gaza in response to a barrage of rockets fired by the Islamist movement Hamas amid spiraling violence sparked by unrest at Jerusalem's Al-Aqsa Mosque compound.",
+   "pdq": "4c99f2e6e74c8e96386b3329c8d64d0c12f6ce63239c9cd6c66173719d928dac",
+   "pdq_quality": 100,
+   "phash": "d91a24c753b59c63",
+   "dhash": "d0f0b0f8e9f0d69b",
+   "crop_resistant": [
+    "b0b0b0984c682133",
+    "b63cb4e424a4a4b5",
+    "d0f0b0f8e9f0d69b"
+   ]
+  },
+  {
+   "case_id": "case_28",
+   "event": "2022 January\u2013February, Canada \"Freedom Convoy\" protests",
+   "path": "data/media/case_28/original.jpg",
+   "earliest_date": "2019-02-14",
+   "earliest_source": "CTV News",
+   "earliest_url": "https://www.ctvnews.ca/canada/article/truck-convoy-heads-to-ottawa-to-protest-lack-of-pipeline-progress/",
+   "earliest_caption": "A convoy of at least 100 trucks is driving from Alberta to Parliament Hill to draw attention to what it says is Ottawa\u2019s lack of support for the energy sector.",
+   "pdq": "26f6c9ccf5215b469bb062cd8568d611f26e0bfc0bb7a480fe57796a0b2c06b3",
+   "pdq_quality": 100,
+   "phash": "98e69a2b5580f69e",
+   "dhash": "b03b34a63a9bb938",
+   "crop_resistant": [
+    "31b07b34a4a63a36",
+    "3a309c9fd453dbd9",
+    "a163f2d2c8e4f474",
+    "36b2ba580c0c1c14",
+    "a4a63b369b79b438",
+    "2b21418181834248"
+   ]
+  },
+  {
+   "case_id": "case_29",
+   "event": "2022 January\u2013February, Canada \"Freedom Convoy\" protests",
+   "path": "data/media/case_29/original.jpeg",
+   "earliest_date": "2018-12-17",
+   "earliest_source": "Franktmcveety via X (photo by Ron Potts)",
+   "earliest_url": "https://x.com/Franktmcveety/status/1074454160165097473",
+   "earliest_caption": "Over 745  truck convoy in support of Canadian oil and gas in Grande Prairie today! In support of jobs in our energy sector. @CanadaAction",
+   "pdq": "c4e98a48d499a8b859991d9bba317f33e5439eed5d666ac5e5b81610393c65b0",
+   "pdq_quality": 100,
+   "phash": "b9861e040ed1bb7b",
+   "dhash": "786d199a9a9a9a3b",
+   "crop_resistant": [
+    "787925991999969a",
+    "98ceca82cac8f0c1",
+    "f0e4a8d16330986f",
+    "d0d8fcfcb070c1e1",
+    "dce0fcfcfcfcf0e4",
+    "c81ecdc8e0ecf1e3",
+    "7ccd511db39a1bce",
+    "6d09999e9a9a9a3b",
+    "e040cd0507cebd69",
+    "163e7c67e4e47113",
+    "58491f3feacc9fbe"
+   ]
+  },
+  {
+   "case_id": "case_30",
+   "event": "2022 January\u2013February, Canada \"Freedom Convoy\" protests",
+   "path": "data/media/case_30/original.jpg",
+   "earliest_date": "2019-07-12",
+   "earliest_source": "Blackjacks Roadhouse & Games Room",
+   "earliest_url": "https://www.facebook.com/BlackjacksRoadhouse/photos/a.296351020434805/2258890577514163",
+   "earliest_caption": "",
+   "pdq": "3e4e36e4d9b0e9907661acafa3deda0651f82d518254f00f65beda36b01b05f8",
+   "pdq_quality": 100,
+   "phash": "908f6c363e7895c5",
+   "dhash": "f8f8f09ddcbc8cac",
+   "crop_resistant": [
+    "ccccc4d4d60cd890",
+    "b6b6b6b6b63630dc",
+    "f8f8f09ddcbc8cac"
+   ]
+  },
+  {
+   "case_id": "case_31",
+   "event": "2026 March\u2013July, US-Israel war on Iran",
+   "path": "data/media/case_31/original.jpg",
+   "earliest_date": "2023-05-21",
+   "earliest_source": "Reuters",
+   "earliest_url": "https://www.reutersconnect.com/item/hezbollah-members-take-part-in-a-military-exercise-during-a-media-tour-organized-for-the-occasion-of-resistance-and-liberation-day-in-aaramta/dGFnOnJldXRlcnMuY29tLDIwMjM6bmV3c21sX1JDMlcyMUE1UE5NWA",
+   "earliest_caption": "Hezbollah members take part in a military exercise during a media tour organized for the occasion of Resistance and Liberation Day, in Aaramta May 21, 2023.",
+   "pdq": "53964b96eccbf46d363c5b3b4b9021e014608230e97d7e1616e67b99eb3d144d",
+   "pdq_quality": 100,
+   "phash": "c6d9de4c32345f06",
+   "dhash": "60d16ad5e464a664",
+   "crop_resistant": [
+    "6873f1d96b26d5ed",
+    "8d99e0f1bc7e9ab6",
+    "93999c989e8cbe3c",
+    "8be734acbcb0189d",
+    "1442042d2436a696",
+    "b4b4347af292a4a0",
+    "5e7a7466c59541b3",
+    "969b9f8606ce4325",
+    "3232180876060604",
+    "5b4f6d030d8f66a1",
+    "6b2edde464662464",
+    "6171585ae4652492",
+    "23636b5b30919cd9"
+   ]
+  },
+  {
+   "case_id": "case_32",
+   "event": "2026 March\u2013July, US-Israel war on Iran",
+   "path": "data/media/case_32/original.jpg",
+   "earliest_date": "2018-10-17",
+   "earliest_source": "The Prime Minister of Israel via Facebook",
+   "earliest_url": "https://www.facebook.com/IsraeliPM/posts/prime-minister-benjamin-netanyahu-held-a-security-assessment-at-the-headquarters/2341249345889797/",
+   "earliest_caption": "Prime Minister Benjamin Netanyahu held a security assessment at the headquarters of the IDF Gaza Division, with the participation of Defense Minister Avigdor Liberman, Deputy IDF Chief-of-Staff Maj.-Gen. Aviv Kochavi, National Security Council Director Meir Ben-Shabbat, ISA Director Nadav Argaman and senior security establishment officials...",
+   "pdq": "831db673ccccf71cc03604c8817291cbfdc8fd2a7c821b0193c3adda64be7e3c",
+   "pdq_quality": 100,
+   "phash": "db9ebeade1c0a022",
+   "dhash": "a0282889d2d261cc",
+   "crop_resistant": [
+    "d9d8d21339d9d898",
+    "30d0d898d898a9a9",
+    "bfbfbfffbfcffd7f",
+    "a0282889d2d261cc"
+   ]
+  },
+  {
+   "case_id": "case_33",
+   "event": "2026 March\u2013July, US-Israel war on Iran",
+   "path": "data/media/case_33/original.jpg",
+   "earliest_date": "2025-03-05",
+   "earliest_source": "Interesting Engineering",
+   "earliest_url": "https://interestingengineering.com/military/us-army-black-hawk-helicopter-crashes",
+   "earliest_caption": "Crashed US Army helicopter.",
+   "pdq": "3508c91f2e684ca84ce77bf72f4c01cdc72d7e5506327067d3d98ffa61047670",
+   "pdq_quality": 100,
+   "phash": "a586902fcdf326d1",
+   "dhash": "e6e54f1b720f99b4",
+   "crop_resistant": [
+    "cce161e4666d6867",
+    "66eeccd244649e83",
+    "c7d929787941cc25",
+    "0f3a6180ac2e2a2e",
+    "8f4134f63e36b173",
+    "2226c2d0a1e1cce7",
+    "0b1320d48aa8a899",
+    "2cb8f8e8b9ef8715",
+    "7249c575d3c78591",
+    "e6e54f1b720f99b4",
+    "0dcd8d1d5a34b687",
+    "f170c89d31a28383",
+    "b4d5db5a9a0b65c6",
+    "6567531752685654"
+   ]
+  },
+  {
+   "case_id": "case_34",
+   "event": "2026 March\u2013September, Strait of Hormuz shipping attacks",
+   "path": "data/media/case_34/original.jpg",
+   "earliest_date": "2025-06-17",
+   "earliest_source": "The Sun U.S.",
+   "earliest_url": "https://www.the-sun.com/news/14503557/cargo-ship-fire-tanker/",
+   "earliest_caption": "The terrifying moment an oil tanker was sent up in flames after a midsea crash",
+   "pdq": "81560b275b2545f9ae167a05444ead6cf982535ab225b7e1c64e18f6eda9e659",
+   "pdq_quality": 100,
+   "phash": "edc84ab7b94252ac",
+   "dhash": "1266809b364c4520",
+   "crop_resistant": [
+    "3e241ce9cace0e37",
+    "f37343f3b3d3860c",
+    "a383f2e6c7d36038",
+    "3e7cfc3c38634990",
+    "9993363e4c4d3740",
+    "f0f0b0b0b0303030",
+    "5232e699963e4d45",
+    "1e40000020c09024"
+   ]
+  },
+  {
+   "case_id": "case_35",
+   "event": "2026 March\u2013September, Strait of Hormuz shipping attacks",
+   "path": "data/media/case_35/original.jpg",
+   "earliest_date": "2025-08-30",
+   "earliest_source": "Anadolu via Getty Images",
+   "earliest_url": "https://www.gettyimages.in/detail/news-photo/an-explosion-is-seen-on-the-sea-during-the-performance-of-news-photo/2232144151",
+   "earliest_caption": "ISTANBUL, TURKIYE - AUGUST 30: An explosion is seen on the sea during the performance of the Underwater Offense (SAT) and Underwater Defense Group (SAS) commands as part of TEKNOFEST Blue Homeland, reflecting the vision of the National Technology Initiative at sea, in Istanbul, Turkiye, on August 30, 2025.",
+   "pdq": "99dda4cdcec219d839b54c86c6cca6733233d318c33ce4d306938f39da6c78c6",
+   "pdq_quality": 100,
+   "phash": "f0b11b4ee6651e8c",
+   "dhash": "d8989486e4658430",
+   "crop_resistant": [
+    "e0989a9496c6e469",
+    "9a9c96c6e16d1630"
+   ]
+  },
+  {
+   "case_id": "case_36",
+   "event": "2026 March\u2013September, Strait of Hormuz shipping attacks",
+   "path": "data/media/case_36/original.jpg",
+   "earliest_date": "1991-04-11",
+   "earliest_source": "Alamy",
+   "earliest_url": "https://www.alamy.com/stock-photo-disaster-of-haven-oil-tanker-went-up-in-flames-and-sunk-in-front-of-84289957.html",
+   "earliest_caption": "The 11 April 1991 the Haven oil-tanker, coming from the Kharg terminal in the Persian Gulf with a load of 220 thousand tons of \"iranian heavy oil\", catch fire in front of Genoa, and sink, killing some men of the crew and provoking most serious ecological accident of this type never happened in Italy",
+   "pdq": "b67610373bb3110bb64026744a6cdcece5afee020bd7dd92d929c92a8934fb64",
+   "pdq_quality": 100,
+   "phash": "b39316ae4ea675a0",
+   "dhash": "ec5cdedfaf37ef2f",
+   "crop_resistant": [
+    "d0c0b8b2f6bf3ebe",
+    "ec5cdedfaf37ef2f"
+   ]
+  },
+  {
+   "case_id": "case_37",
+   "event": "2026 July, FIFA World Cup",
+   "path": "data/media/case_37/original.jpg",
+   "earliest_date": "2022-12-18",
+   "earliest_source": "Getty Images",
+   "earliest_url": "https://www.gettyimages.co.uk/detail/news-photo/assistant-referee-tomasz-listkiewicz-lionel-messi-of-news-photo/1245699964",
+   "earliest_caption": "LUSAIL CITY, QATAR - DECEMBER 18: (LTR) Assistant Referee Tomasz Listkiewicz, Lionel Messi of Argentina, Fourth Official Ismail Elfath, Referee Szymon Marciniak, Hugo Lloris of France and Assistant Referee Pawel Sokolnicki line up for a photo before the FIFA World Cup Qatar 2022 Final match between Argentina and France at Lusail Stadium on December 18, 2022 in Lusail City, Qatar",
+   "pdq": "6bf0cb1a7abc91d4834e51ead0ab6a5e9dd6f4b5da22764a28f281f3d3092f00",
+   "pdq_quality": 100,
+   "phash": "96886867b7a9a2d6",
+   "dhash": "cbb4accc4ccdc970",
+   "crop_resistant": [
+    "a0d0e171984e272b",
+    "89187250d033b232",
+    "cc8c8adc9c7c7a5a",
+    "cbb4accc4ccdc970"
+   ]
+  },
+  {
+   "case_id": "case_38",
+   "event": "2026 July, FIFA World Cup",
+   "path": "data/media/case_38/original.jpg",
+   "earliest_date": "2026-06-21",
+   "earliest_source": "AP (Erik S. Lesser)",
+   "earliest_url": "https://newsroom.ap.org/editorial-photos-videos/detail?itemid=35935fc7fe374176b79b4c300d02ac5a",
+   "earliest_caption": "Spain's Lamine Yamal celebrates after scoring his side's opening goal during the World Cup Group H soccer match between Spain and Saudi Arabia in Atlanta, Sunday, June 21, 2026.",
+   "pdq": "dee8d783c78f6cd3a945af05932cd62316a916ef348e0c36295deb702871389c",
+   "pdq_quality": 100,
+   "phash": "b6184787d932b8e9",
+   "dhash": "52a7353dac8cccce",
+   "crop_resistant": [
+    "1b96f6646222a2a2",
+    "f8d8abe4444d6d64",
+    "1999e6eac6b094f0",
+    "ce2829e8893b8382",
+    "cac347c4327474d4",
+    "52a7353dac8cccce",
+    "ce26068216480596"
+   ]
+  },
+  {
+   "case_id": "case_39",
+   "event": "2026 July, FIFA World Cup",
+   "path": "data/media/case_39/original.jpg",
+   "earliest_date": "2024-01-23",
+   "earliest_source": "u/Sensitive_Counter150 via Reddit",
+   "earliest_url": "https://www.reddit.com/r/vexillology/comments/19dj6vf/help_me_identify_the_see_flags_i_saw_on_my_trip/",
+   "earliest_caption": "Help me identify the see flags I saw on my trip to Edinburgh",
+   "pdq": "529e4afa83dda50db16a26a55820da55a656b15a77aa47aec8752bd572d6d422",
+   "pdq_quality": 100,
+   "phash": "a8a2b5d5d73a2a29",
+   "dhash": "30cea7a9e2b03b4a",
+   "crop_resistant": [
+    "c0c0708dce27a3af",
+    "c2ce4918492ab407",
+    "89b39accfa62f621",
+    "001c963e9a4fb63b",
+    "cf27a92ae2303b1b"
+   ]
+  },
+  {
+   "case_id": "case_40",
+   "event": "2026 February, Minneapolis anti-ICE protests",
+   "path": "data/media/case_40/original.jpg",
+   "earliest_date": "2025-06-08",
+   "earliest_source": "The New York Times (Mark Abramson)",
+   "earliest_url": "https://www.nytimes.com/2025/06/08/us/mexican-flag-protest-los-angeles.html",
+   "earliest_caption": "Trump officials have homed in on Mexican and other Latin American flags that are flying at the protests in Los Angeles.",
+   "pdq": "d91645be26c9b65955acc997fcaf39c901c8ca5dd42d261337123c9e91ec49d1",
+   "pdq_quality": 100,
+   "phash": "abc5183ca464dadd",
+   "dhash": "5e5848ce2f3d07b9",
+   "crop_resistant": [
+    "a5676c66f3621b37",
+    "95b9f9b167cf4b57",
+    "fafafa9adab8bcbc",
+    "4020a0b88cccc4c4",
+    "f3e60686864646cf",
+    "5e5848ce2f3d07b9"
    ]
   }
  ]

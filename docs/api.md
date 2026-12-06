@@ -211,8 +211,8 @@ field (see [`terminology.md`](terminology.md)). It gets filled once the
 fact-check probe exists, or from a C2PA manifest that carries a caption.
 
 `earliest_known_appearance` is real whenever `phash` fires, and limited to our
-own 25-case index until reverse search is wired in. Recall is **13/25 on real
-reuse** and **373/500 on synthetic transformations** — both correct, measuring
+own 40-case index until live reverse search exists. Recall is **22/40 on real
+reuse** and **593/800 on synthetic transformations** — both correct, measuring
 different things: [`findings-hashing.md`](findings-hashing.md).
 
 For the panel, the practical consequence is that **`no_evidence` is a common

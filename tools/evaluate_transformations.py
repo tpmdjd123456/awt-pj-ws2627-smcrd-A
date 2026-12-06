@@ -144,10 +144,11 @@ def main() -> int:
     print("""
 Two caveats before quoting the headline number:
 
-1. Every variant here preserves aspect ratio — the crops are centred, removing
-   the same fraction from both dimensions. In the 10 real cases, 8 of 10 changed
-   aspect ratio, and hashing found 1 of 5 real crops against 8 of 10 synthetic
-   20% crops. This curve locates break-points; it overstates real-world recall.
+1. The centred crops preserve aspect ratio; the off-centre ones (crop_offcentre_*)
+   do not, and they are the realistic ones — real reuse is reframed by hand. Read
+   the two bands separately: a centred 20% crop and an off-centre 67% crop are
+   different problems. The curve locates break-points; aggregate synthetic recall
+   still runs above real-world recall.
 
 2. These are all transformations of images already in the index. Real queries
    are of media that may not be in it at all, where the honest answer is
