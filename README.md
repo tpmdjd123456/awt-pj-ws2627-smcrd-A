@@ -59,11 +59,26 @@ rather than breaking the tool.
 
 ## Running the service
 
+Verified from a clean clone on Python 3.13, 11 December 2026.
+
 ```bash
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+python tools/check_dataset.py           # files present, dates sane, citations filled
 python tools/build_hash_index.py        # once, and again after the dataset changes
+python tools/smoke_test.py              # does this clone actually work?
 uvicorn service.main:app --reload --port 8000
 ```
+
+`tools/smoke_test.py` is the ten-second answer to "is it broken?" — it checks
+that a known reuse resolves, that a known miss returns `no_evidence` rather
+than guessing, and that `attested_context` stays null on every hash path.
+
+**`data/hash_index.json` is committed**, so the service runs straight from a
+clone. The trap is that it goes stale when the dataset grows: the service would
+keep answering from the old corpus without failing. `load_index()` warns when
+the entry count and the dataset row count disagree — if you see that warning,
+rebuild before trusting any number.
 
 Two ways in:
 

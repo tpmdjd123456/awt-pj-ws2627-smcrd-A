@@ -189,10 +189,34 @@ def build_index(csv_path: str | Path = "data/dataset.csv") -> dict[str, Any]:
 
 
 def load_index(path: str | Path = INDEX_PATH) -> dict[str, Any] | None:
+    """Load the hash index, warning loudly if it is out of date.
+
+    The index is committed, so a clone can run the service without building
+    anything. That convenience has a trap: once the dataset grows, the
+    committed index is stale and the service answers from an old corpus
+    *without failing* — every number it produces is quietly wrong. This checks
+    the one thing that catches it cheaply.
+    """
     path = Path(path)
     if not path.is_file():
         return None
-    return json.loads(path.read_text())
+    index = json.loads(path.read_text())
+
+    dataset = Path(index.get("source") or "data/dataset.csv")
+    if dataset.is_file():
+        import csv
+
+        with open(dataset, encoding="utf-8-sig", newline="") as f:
+            rows = sum(1 for _ in csv.DictReader(f))
+        if rows != len(index.get("entries", [])):
+            warnings.warn(
+                f"hash index is stale: {len(index['entries'])} entries but "
+                f"{dataset} has {rows} rows. Run "
+                f"`python tools/build_hash_index.py`. Results until then come "
+                f"from the old corpus.",
+                stacklevel=2,
+            )
+    return index
 
 
 # --- query ----------------------------------------------------------------

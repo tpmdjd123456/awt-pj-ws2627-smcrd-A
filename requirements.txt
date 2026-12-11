@@ -1,7 +1,13 @@
+# Verified on Python 3.13 (3.11+ should work). c2pa-python and pdqhash are
+# wheel-dependent and fail confusingly on an unsupported interpreter.
 c2pa-python>=0.38
 fastapi>=0.115
 imagehash>=4.3
 numpy>=1.26
+# Used directly in phash_probe, reverse_search_probe, evaluate_hashing and
+# generate_transformations. It arrives via imagehash too, but relying on a
+# transitive dependency for a direct import is how builds break later.
+Pillow>=10.0
 pdqhash>=0.2
 pydantic>=2.7
 python-multipart>=0.0.9
